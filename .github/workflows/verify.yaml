@@ -36,10 +36,6 @@ jobs:
     - name: Set up Go
       uses: knative/actions/setup-go@main
 
-    - name: Install Dependencies
-      run: |
-        go install github.com/google/ko@latest
-        go install github.com/google/go-licenses@latest
     - name: Check out code
       uses: actions/checkout@v2
 
