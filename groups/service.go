@@ -499,8 +499,8 @@ func (gs *groupService) UpdateGroupSettings(group GoogleGroup) error {
 			log.Printf("> Successfully updated group settings for %q to allow external members and other security settings\n", group.EmailId)
 		} else {
 			log.Printf("dry-run: would update group settings for %q\n", group.EmailId)
-			log.Printf("dry-run: current settings %+q", haveSettings)
-			log.Printf("dry-run: desired settings %+q", wantSettings)
+			log.Printf("dry-run: current settings %+v", haveSettings)
+			log.Printf("dry-run: desired settings %+v", wantSettings)
 		}
 	}
 
